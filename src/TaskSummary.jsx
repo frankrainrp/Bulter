@@ -3,7 +3,7 @@ import { ScrollView, StyleSheet, View, useWindowDimensions } from 'react-native-
 import { BitoText as Text } from './bito/Typography.jsx';
 import { Ring } from './bito/Ring.jsx';
 import { summarizeTasks } from './model.js';
-import { Button, DetroitContainer, DetroitCorners, Icon, PageTitle, colors, s } from './ui.jsx';
+import { Button, AuroraContainer, AuroraCorners, Icon, PageTitle, colors, s } from './ui.jsx';
 
 export function CompletionGauge({ completed, unfinished, percent, compact = false }) {
   const { width } = useWindowDimensions();
@@ -14,7 +14,7 @@ export function CompletionGauge({ completed, unfinished, percent, compact = fals
   return (
     <View style={styles.gaugeWidth} onLayout={({ nativeEvent }) => setAvailable(nativeEvent.layout.width)}>
       <View style={[styles.capture, { width: size + 24 }]}>
-        <DetroitCorners color={colors.accent} size={compact ? 12 : 22} stroke={compact ? 2 : 3} />
+        <AuroraCorners color={colors.accent} size={compact ? 12 : 22} stroke={compact ? 2 : 3} />
         <View
           accessible
           accessibilityRole="progressbar"
@@ -46,13 +46,13 @@ export function TaskSummary({ tasks, onBack }) {
         subtitle="Across all tasks, including those without a date."
         action={<Button label="Back" icon="chevron-back" secondary onPress={onBack} />}
       />
-      <DetroitContainer tone="gray" style={styles.overview}>
+      <AuroraContainer tone="gray" style={styles.overview}>
         <Text style={styles.caption}>Overall completion</Text>
         <CompletionGauge {...result} />
         <Text style={styles.tally}>
           {result.completed} of {result.total} tasks completed
         </Text>
-      </DetroitContainer>
+      </AuroraContainer>
       <View style={styles.counts}>
         <View style={[s.card, s.grow]}>
           <Icon name="ellipse-outline" color={colors.accent} size={17} />

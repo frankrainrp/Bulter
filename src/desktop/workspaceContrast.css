@@ -6,7 +6,7 @@
     background-color: white;
   }
   /* On a forced Canvas, decorative offset lettering becomes a second opaque word. */
-  [data-testid="desktop-workspace"] [data-testid="detroit-title-projection"],
+  [data-testid="desktop-workspace"] [data-testid="aurora-title-projection"],
   .butler-desktop-calendar .dui-calendar__day-label::after {
     display: none;
   }

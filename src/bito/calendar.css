@@ -1,4 +1,4 @@
-/* Extracted from Bito b0cc94418bc91dc84bf379e06a148a6f89b1bc80, familyos/static/detroit-ui.css. */
+/* Extracted from Bito b0cc94418bc91dc84bf379e06a148a6f89b1bc80, familyos/static/aurora-ui.css. */
 .dui-nav{
   --dui-nav-size:34px;
   position:relative;
@@ -100,8 +100,8 @@
   --dui-color-source-blue:#1371BF;
   --dui-color-navy:#2B526D;
   --dui-color-paper-bright:#FAFAFA;
-  --dui-font-bold:LarkeBold,system-ui,sans-serif;
-  --dui-font-thin:LarkeThin,system-ui,sans-serif;
+  --dui-font-bold:AuroraDisplay, AuroraSans,system-ui,sans-serif;
+  --dui-font-thin:AuroraSans,system-ui,sans-serif;
   --dui-motion-focus-ease:cubic-bezier(.18,.72,.22,1);
   --dui-calendar-gap:4px;
   gap:12px;

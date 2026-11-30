@@ -1,0 +1,8 @@
+.aurora-form-button { position: relative; isolation: isolate; cursor: pointer; height: 48px; min-width: 48px; padding: 0 11px; border: 0; background: transparent; font: 600 13px/1.15 AuroraSans, system-ui, sans-serif; }
+.aurora-form-button-size { visibility: hidden; white-space: nowrap; }
+.aurora-form-button:disabled { cursor: default; opacity: .56; }
+.aurora-form-button:focus-visible { outline: 2px solid #1371bf; outline-offset: 0; }
+@media (forced-colors: active) {
+  .aurora-form-button:focus-visible { outline-color: Highlight; }
+  .aurora-form-button .dui-source-button__label span { color: ButtonText !important; }
+}

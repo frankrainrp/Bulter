@@ -1,6 +1,6 @@
 import { useEffect, useId, useLayoutEffect, useRef } from 'react';
 import { colors } from '../ui.jsx';
-import { mountDetroitProgressBar, setDetroitProgress, stopDetroitProgressTimer } from './progress-source.js';
+import { mountAuroraProgressBar, setAuroraProgress, stopAuroraProgressTimer } from './progress-source.js';
 
 import './progress.css';
 
@@ -12,14 +12,14 @@ export function Progress({ done, total, onDark = false }) {
   useLayoutEffect(() => {
     const node = element.current;
     if (!node) return;
-    mountDetroitProgressBar(node);
-    return () => stopDetroitProgressTimer(node);
+    mountAuroraProgressBar(node);
+    return () => stopAuroraProgressTimer(node);
   }, []);
 
   useLayoutEffect(() => {
     if (!element.current) return;
     element.current.style.setProperty('--dui-progress-color', color);
-    setDetroitProgress(element.current, done, { max: total || 1, animate: done > 0 });
+    setAuroraProgress(element.current, done, { max: total || 1, animate: done > 0 });
   }, [color, done, total]);
 
   useEffect(() => {

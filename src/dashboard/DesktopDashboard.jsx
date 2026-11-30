@@ -1,8 +1,8 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Button, SourceButton, colors, s } from '../ui.jsx';
 import { BitoText } from '../bito/Typography.jsx';
-import { DetroitTitle } from '../bito/Title.jsx';
-import { DetroitFormButton } from '../bito/DetroitFormButton.jsx';
+import { AuroraTitle } from '../bito/Title.jsx';
+import { AuroraFormButton } from '../bito/AuroraFormButton.jsx';
 import { dashboardCatalog, moduleDefinition } from './layout.js';
 import { applyDashboardAction, getDashboardLayout, subscribeDashboard } from './dashboardStore.js';
 import { bindingLabels, DashboardContent } from './DashboardContent.jsx';
@@ -127,12 +127,12 @@ function CardForm({ card, busy, save, cancel }) {
           </select>
         </label>
         <div className="dashboard-actions">
-          <DetroitFormButton type="submit" primary disabled={busy}>
+          <AuroraFormButton type="submit" primary disabled={busy}>
             {card ? 'Save changes' : 'Add to dashboard'}
-          </DetroitFormButton>
-          <DetroitFormButton onClick={cancel} disabled={busy}>
+          </AuroraFormButton>
+          <AuroraFormButton onClick={cancel} disabled={busy}>
             Cancel
-          </DetroitFormButton>
+          </AuroraFormButton>
         </div>
       </fieldset>
     </form>
@@ -228,7 +228,7 @@ export function DesktopDashboard({ workspace, today }) {
   return (
     <main className="butler-dashboard" aria-label="Dashboard workspace">
       <header className="dashboard-heading">
-        <DetroitTitle title="Dashboard" />
+        <AuroraTitle title="Dashboard" />
         <div className="dashboard-top-actions">
           {editing && (
             <Button label="Add card" icon="add" onPress={() => openForm('new')} disabled={busy || !layout} />
@@ -255,7 +255,7 @@ export function DesktopDashboard({ workspace, today }) {
       {error && (
         <div role="alert" className="dashboard-error">
           {error}{' '}
-          {!layout && <DetroitFormButton onClick={() => setReload((n) => n + 1)}>Try again</DetroitFormButton>}
+          {!layout && <AuroraFormButton onClick={() => setReload((n) => n + 1)}>Try again</AuroraFormButton>}
         </div>
       )}
       <div className="dashboard-sr" role="status" aria-live="polite">
@@ -279,34 +279,34 @@ export function DesktopDashboard({ workspace, today }) {
             <DashboardContent card={card} workspace={workspace} today={today} />
             {editing && (
               <div className="dashboard-actions dashboard-card-actions">
-                <DetroitFormButton
+                <AuroraFormButton
                   onClick={() => openForm(card.id)}
                   disabled={busy}
                   aria-label={'Edit ' + card.title}
                 >
                   Edit
-                </DetroitFormButton>
-                <DetroitFormButton
+                </AuroraFormButton>
+                <AuroraFormButton
                   onClick={() => void save({ op: 'move', id: card.id, index: index - 1 })}
                   disabled={busy || index === 0}
                   aria-label={'Move ' + card.title + ' earlier'}
                 >
                   Earlier
-                </DetroitFormButton>
-                <DetroitFormButton
+                </AuroraFormButton>
+                <AuroraFormButton
                   onClick={() => void save({ op: 'move', id: card.id, index: index + 1 })}
                   disabled={busy || index === layout.modules.length - 1}
                   aria-label={'Move ' + card.title + ' later'}
                 >
                   Later
-                </DetroitFormButton>
-                <DetroitFormButton
+                </AuroraFormButton>
+                <AuroraFormButton
                   onClick={() => void save({ op: 'remove', id: card.id })}
                   disabled={busy}
                   aria-label={'Remove ' + card.title}
                 >
                   Remove
-                </DetroitFormButton>
+                </AuroraFormButton>
               </div>
             )}
           </article>

@@ -1,4 +1,4 @@
-// Extracted from frankrainrp/Bito b0cc94418bc91dc84bf379e06a148a6f89b1bc80, familyos/static/detroit-ui.js.
+// Extracted from frankrainrp/Bito b0cc94418bc91dc84bf379e06a148a6f89b1bc80, familyos/static/aurora-ui.js.
 // C346 supplies its civil date keys and month callbacks for the React workspace.
 
 /* --- src/core/state.js --- */

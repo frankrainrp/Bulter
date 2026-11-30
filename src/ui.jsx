@@ -7,7 +7,7 @@ import { SourceButtonChrome } from './bito/SourceButtonChrome.jsx';
 import { StackedPanel } from './bito/StackedPanel.jsx';
 import { useReducedMotion } from './bito/useReducedMotion.js';
 import { BitoGlyph, hasBitoGlyph } from './bito/BitoGlyph.jsx';
-import { DetroitTitle } from './bito/Title.jsx';
+import { AuroraTitle } from './bito/Title.jsx';
 
 export const colors = {
   page: '#F1F1F1',
@@ -26,17 +26,17 @@ export const colors = {
   dangerSoft: '#FBECEF',
 };
 
-// Detroit's selected-state surface, with a solid fallback on native hosts.
+// Aurora's selected-state surface, with a solid fallback on native hosts.
 const focusGradient =
   'linear-gradient(180deg, #112C42 0%, #0F314D 30%, #163855 35%, #123E61 60%, #113759 95%, #012747 100%)';
-export const detroitFocusSurface = {
+export const auroraFocusSurface = {
   backgroundColor: colors.dark,
   ...(Platform.OS === 'web'
     ? { backgroundImage: focusGradient }
     : { experimental_backgroundImage: focusGradient }),
 };
 
-export function DetroitContainer({ tone = 'blue', variant = 'plain', style, ...props }) {
+export function AuroraContainer({ tone = 'blue', variant = 'plain', style, ...props }) {
   if (variant === 'stacked')
     return (
       <StackedPanel tone={tone}>
@@ -46,7 +46,7 @@ export function DetroitContainer({ tone = 'blue', variant = 'plain', style, ...p
   return <View {...props} style={[tone === 'blue' ? s.navySurface : s.paperSurface, style]} />;
 }
 
-export function DetroitCorners({ color = colors.accent, size = 14, inset = 0, stroke = 2, acquire = false }) {
+export function AuroraCorners({ color = colors.accent, size = 14, inset = 0, stroke = 2, acquire = false }) {
   const clock = useRef(new Animated.Value(0)).current;
   const reduced = useReducedMotion();
   useEffect(() => {
@@ -214,7 +214,7 @@ export function PageTitle({ title, subtitle, action }) {
   return (
     <View style={s.titleRow}>
       <View style={s.grow}>
-        <DetroitTitle title={title} />
+        <AuroraTitle title={title} />
         {subtitle && <Text style={s.subtitle}>{subtitle}</Text>}
       </View>
       {action}
@@ -258,7 +258,7 @@ export function Field({ label, multiline, onFocus, onBlur, ...props }) {
           }}
           style={[s.input, multiline && s.multiline]}
         />
-        {focused && <DetroitCorners size={8} stroke={1} />}
+        {focused && <AuroraCorners size={8} stroke={1} />}
       </View>
     </View>
   );
@@ -346,7 +346,7 @@ export const s = StyleSheet.create({
   field: { gap: 7 },
   fieldHost: { backgroundColor: colors.paper },
   input: {
-    fontFamily: 'LarkeBold',
+    fontFamily: 'AuroraDisplay, AuroraSans',
     paddingVertical: 14,
     paddingHorizontal: 14,
     minHeight: 56,
@@ -365,7 +365,7 @@ export const s = StyleSheet.create({
     justifyContent: 'center',
     backgroundColor: colors.paper,
   },
-  choiceSelected: detroitFocusSurface,
+  choiceSelected: auroraFocusSurface,
   choiceText: { fontSize: 13, color: colors.accent, fontWeight: '600' },
   choiceTextSelected: { color: '#FFFFFF' },
   error: {

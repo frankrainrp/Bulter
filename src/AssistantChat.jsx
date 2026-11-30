@@ -11,7 +11,7 @@ import { ImageReveal } from './chat/ImageReveal.jsx';
 import { splitReplyImages } from './chat/replyImages.js';
 import { OrbReplyReveal } from './chat/OrbReplyReveal.jsx';
 import { ReplyContent, splitDesktopReplyImages } from './chat/ReplyContent.jsx';
-import { DetroitCorners, IconButton, SourceButton, colors } from './ui.jsx';
+import { AuroraCorners, IconButton, SourceButton, colors } from './ui.jsx';
 
 const emptyText = () => '';
 const noSubscription = () => () => {};
@@ -118,7 +118,7 @@ function InputPod({ assistant, onSend, onStop, onModels, compact, desktop, focus
           onStop={onStop}
         />
       </View>
-      {focused && <DetroitCorners size={8} stroke={1} color={colors.accent} />}
+      {focused && <AuroraCorners size={8} stroke={1} color={colors.accent} />}
     </View>
   );
 }

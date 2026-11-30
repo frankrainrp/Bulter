@@ -1,9 +1,8 @@
 import { useLayoutEffect, useRef, useState } from 'react';
 import { SourceButtonChrome } from './SourceButtonChrome.jsx';
-import './detroitFormButton.css';
+import './auroraFormButton.css';
 
-// A native submit button can participate in implicit Enter submission and fieldset validation.
-export function DetroitFormButton({ children, primary = false, type = 'button', ...props }) {
+export function AuroraFormButton({ children, primary = false, type = 'button', ...props }) {
   const ref = useRef(null);
   const [width, setWidth] = useState(0);
   const [focus, setFocus] = useState(false);
@@ -23,7 +22,7 @@ export function DetroitFormButton({ children, primary = false, type = 'button', 
       {...props}
       type={type}
       aria-label={props['aria-label'] ?? children}
-      className="detroit-form-button"
+      className="aurora-form-button"
       onFocus={() => setFocus(true)}
       onBlur={() => {
         setFocus(false);
@@ -42,7 +41,7 @@ export function DetroitFormButton({ children, primary = false, type = 'button', 
       }}
       onKeyUp={() => setPressed(false)}
     >
-      <span className="detroit-form-button-size" aria-hidden>
+      <span className="aurora-form-button-size" aria-hidden>
         {children}
       </span>
       <SourceButtonChrome

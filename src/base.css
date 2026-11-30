@@ -1,11 +1,21 @@
 @font-face {
-  font-family: LarkeThin;
-  src: url('../assets/type/LarkeNeue-Thin.ttf') format('truetype');
+  font-family: AuroraDisplay;
+  src: url('../assets/type/AuroraDisplay-Light.ttf') format('truetype');
+  font-weight: 300;
   font-display: swap;
 }
 @font-face {
-  font-family: LarkeBold;
-  src: url('../assets/type/LarkeNeue-Bold.ttf') format('truetype');
+  font-family: AuroraDisplay;
+  src: url('../assets/type/AuroraDisplay-Bold.ttf') format('truetype');
+  font-weight: 600 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: AuroraSans;
+  src:
+    url('../assets/type/Outfit-Variable.ttf') format('truetype-variations'),
+    url('../assets/type/Outfit-Variable.ttf') format('truetype');
+  font-weight: 100 900;
   font-display: swap;
 }
 @font-face {
@@ -20,7 +30,8 @@ html, body, #root {
 }
 body {
   overflow: hidden;
-  background: #f8fafb;
+  background: #f6f9fd;
+  font-family: AuroraSans, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
   -webkit-text-size-adjust: 100%;
 }
 #root {

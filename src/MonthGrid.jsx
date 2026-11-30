@@ -3,7 +3,7 @@ import { StyleSheet } from 'react-native-web';
 import { Calendar } from './bito/calendar.js';
 import { calendarMonth, dayLabel } from './bito/calendarModel.js';
 import { formatDate, moveMonth, sortTasks } from './model.js';
-import { Button, DetroitContainer } from './ui.jsx';
+import { Button, AuroraContainer } from './ui.jsx';
 import './bito/calendar.css';
 
 function rollDateNumber(label, previous, direction, heading = false) {
@@ -177,10 +177,10 @@ export function MonthGrid(props) {
   }, [month, selected, today, tasks, onPick, onMonth, desktop, onOpenTask]);
 
   return (
-    <DetroitContainer tone="gray" style={styles.container}>
+    <AuroraContainer tone="gray" style={styles.container}>
       <div ref={host} className={desktop ? 'bito-calendar butler-calendar-month' : 'bito-calendar'} />
       <Button label="Today" secondary icon="today-outline" onPress={onToday} />
-    </DetroitContainer>
+    </AuroraContainer>
   );
 }
 

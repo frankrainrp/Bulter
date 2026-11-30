@@ -1,4 +1,4 @@
-// Paths from ICON_MARKUP, Bito's bundled Detroit UI at b0cc94418bc91dc84bf379e06a148a6f89b1bc80.
+// Paths from ICON_MARKUP, Bito's bundled Aurora UI at b0cc94418bc91dc84bf379e06a148a6f89b1bc80.
 const paths = {
   add: <path d="M32 14v36M14 32h36" />,
   checkmark: <path d="m14 34 13 13 24-29" />,

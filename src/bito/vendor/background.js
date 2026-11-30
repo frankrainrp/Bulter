@@ -47,7 +47,7 @@ export function mountDetroitBackground(el){
   return el;
 }
 
-export function mountDetroitPageBackground(root){
+export function mountAuroraPageBackground(root){
   root.classList.add('dui-background-root');
   let layer=root.querySelector(':scope > .dui-background');
   if(!layer){

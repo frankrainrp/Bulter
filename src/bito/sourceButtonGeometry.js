@@ -13,7 +13,7 @@ const kinds = [
   'rect',
 ];
 
-// Bito's layoutPieces() and detroit-family.css compact host constraint.
+// Bito's layoutPieces() and aurora-ui.css compact host constraint.
 export function sourceButtonGeometry(width, height, inset, tab = false) {
   const bodyWidth = Math.max(0, width - inset * 2);
   const bodyHeight = Math.max(0, tab ? Math.min(height - 30, 34) : Math.min(height - 30, bodyWidth / 7));

@@ -3,7 +3,7 @@ import { StyleSheet, View, useWindowDimensions } from 'react-native-web';
 import { BitoText as Text } from './Typography.jsx';
 
 // Bito's compact Title variant. The offset copy is decorative, as in TitleDisplay.
-export function DetroitTitle({ title }) {
+export function AuroraTitle({ title }) {
   const { width } = useWindowDimensions();
   const [available, setAvailable] = useState(0);
   const longest = Math.max(
@@ -19,7 +19,7 @@ export function DetroitTitle({ title }) {
   return (
     <View style={styles.stack} onLayout={({ nativeEvent }) => setAvailable(nativeEvent.layout.width)}>
       <Text
-        testID="detroit-title-projection"
+        testID="aurora-title-projection"
         aria-hidden
         importantForAccessibility="no"
         accessible={false}

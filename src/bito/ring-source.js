@@ -1,4 +1,4 @@
-/* Extracted from Bito master familyos/static/detroit-ui.js (Movement and PieChart). */
+/* Extracted from Bito master familyos/static/aurora-ui.js (Movement and PieChart). */
 /* --- src/primitives/movement.js --- */
 const MOVEMENT_DEFAULTS={
   returnMs:520,

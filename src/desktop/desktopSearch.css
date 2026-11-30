@@ -10,7 +10,7 @@
   border-radius: 5px;
   background: #edf2f4;
   color: #242b33;
-  font-family: LarkeThin, system-ui, sans-serif;
+  font-family: AuroraSans, system-ui, sans-serif;
 }
 .butler-workspace-search:focus-within { outline: 2px solid #1371bf; outline-offset: 2px; }
 .butler-workspace-search input {
@@ -31,7 +31,7 @@
 .butler-search-popup [role="listbox"] { min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
 .butler-search-pages { display: flex; align-items: center; gap: 6px; padding: 4px 8px; background: #edf2f4; }
 .butler-search-pages span { flex: 1; font-size: 13px; color: #4a5a6b; }
-.butler-search-pages button { min-height: 32px; padding: 3px 8px; border: 0; color: #195c89; background: transparent; font: 13px LarkeBold, system-ui, sans-serif; cursor: pointer; }
+.butler-search-pages button { min-height: 32px; padding: 3px 8px; border: 0; color: #195c89; background: transparent; font: 13px AuroraDisplay, AuroraSans, system-ui, sans-serif; cursor: pointer; }
 .butler-search-pages button:disabled { color: #626c73; cursor: default; }
 .butler-search-pages button:enabled:hover { background: #dce8ee; }
 .butler-search-pages button:focus-visible { outline: 2px solid #1371bf; outline-offset: -2px; }
@@ -43,7 +43,7 @@
 .butler-search-result[aria-selected=true] { background: #e4eef3; }
 .butler-search-result small { color: #4a5a6b; align-self: center; font-size: 12px; }
 .butler-search-result strong, .butler-search-result span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.butler-search-result strong { font: 14px LarkeBold, system-ui, sans-serif; }
+.butler-search-result strong { font: 14px AuroraDisplay, AuroraSans, system-ui, sans-serif; }
 .butler-search-result span { grid-column: 2; color: #4a5a6b; font-size: 13px; }
 .butler-search-result mark { background: #d5e8f3; color: #123952; }
 .butler-search-popup p { margin: 0; padding: 14px; }

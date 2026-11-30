@@ -41,9 +41,9 @@ export const workspaceTools = [
   {
     name: 'customize_dashboard',
     label: 'Dashboard layout',
-    hint: 'Arrange Detroit UI cards on your local dashboard.',
+    hint: 'Arrange Aurora UI cards on your local dashboard.',
     description:
-      'Customize the dashboard using its built-in Detroit UI components when the user asks to change their dashboard. Inspect first for the current layout, supported components and settings. Add a component by type, or update, remove or move it by its existing id. index is zero-based, span is 1 or 2 columns. Layout actions change only the arrangement and settings of cards.',
+      'Customize the dashboard using its built-in Aurora UI components when the user asks to change their dashboard. Inspect first for the current layout, supported components and settings. Add a component by type, or update, remove or move it by its existing id. index is zero-based, span is 1 or 2 columns. Layout actions change only the arrangement and settings of cards.',
     parameters: {
       type: 'object',
       properties: {

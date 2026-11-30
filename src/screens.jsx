@@ -14,7 +14,7 @@ import { DesktopCalendar } from './desktop/DesktopCalendar.jsx';
 import { DesktopTaskCheck } from './desktop/DesktopTaskCheck.jsx';
 import { useTaskCompletion } from './desktop/useTaskCompletion.js';
 import { Progress } from './bito/Progress.jsx';
-import { Button, Choices, DetroitContainer, Empty, Icon, PageTitle, colors, s } from './ui.jsx';
+import { Button, Choices, AuroraContainer, Empty, Icon, PageTitle, colors, s } from './ui.jsx';
 
 function TaskRow({ task, saving, onOpen, onToggle, onDark = false, control, settled }) {
   const done = task.status === 'done';
@@ -131,7 +131,7 @@ export function TasksScreen({ tasks, today, filter, onFilter, onAdd, onSummary, 
             subtitle={formatDate(today, { weekday: 'long', month: 'long', day: 'numeric' })}
             action={<Button label="New task" icon="add" onPress={onAdd} />}
           />
-          <DetroitContainer variant="stacked" style={styles.focus}>
+          <AuroraContainer variant="stacked" style={styles.focus}>
             <View style={s.row}>
               <Icon name="today-outline" color={colors.onDark} size={18} />
               <Text style={styles.focusLabel}>Today’s progress</Text>
@@ -140,7 +140,7 @@ export function TasksScreen({ tasks, today, filter, onFilter, onAdd, onSummary, 
               {brief.doneToday} of {todayTotal} done
             </Text>
             <Progress done={brief.doneToday} total={todayTotal} onDark />
-          </DetroitContainer>
+          </AuroraContainer>
           <View style={styles.taskControls}>
             <Button label="View summary" icon="pie-chart-outline" secondary onPress={onSummary} />
             <Choices label="Tasks" options={filterOptions} current={filter} onChange={onFilter} />
@@ -202,7 +202,7 @@ export function CalendarScreen({
     />
   );
   const selectedAgenda = (
-    <DetroitContainer variant="stacked" style={styles.agenda}>
+    <AuroraContainer variant="stacked" style={styles.agenda}>
       <Text accessibilityRole="header" style={styles.agendaTitle}>
         {formatDate(selected, { weekday: 'long', month: 'long', day: 'numeric' })}
       </Text>
@@ -218,7 +218,7 @@ export function CalendarScreen({
       )}
       {!agenda.length && <Text style={[s.itemTitle, styles.lightText]}>Nothing due</Text>}
       {!desktop && <Button icon="add" label="New task" onDark secondary onPress={() => onAdd(selected)} />}
-    </DetroitContainer>
+    </AuroraContainer>
   );
 
   if (desktop)

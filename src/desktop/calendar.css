@@ -12,9 +12,9 @@
   min-height: 0;
   min-width: 0;
   color: var(--calendar-ink);
-  font-family: LarkeThin, system-ui, sans-serif;
+  font-family: AuroraSans, system-ui, sans-serif;
 }
-.butler-desktop-calendar button { font-family: LarkeBold, system-ui, sans-serif; }
+.butler-desktop-calendar button { font-family: AuroraDisplay, AuroraSans, system-ui, sans-serif; }
 .butler-calendar-rail, .butler-calendar-workspace { overflow-y: auto; min-height: 0; }
 .butler-calendar-rail { background: rgba(250,250,250,.84); padding: 16px 12px; }
 .butler-calendar-workspace { container: butler-planner / inline-size; padding: 20px 24px 32px; }
@@ -22,10 +22,10 @@
 .butler-calendar-views > :first-child { margin: 0; }
 .butler-calendar-mini { margin-bottom: 18px; }
 .butler-calendar-mini header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 7px; }
-.butler-calendar-mini h2 { margin: 0; font: 15px/1.3 LarkeBold, system-ui, sans-serif; }
+.butler-calendar-mini h2 { margin: 0; font: 15px/1.3 AuroraDisplay, AuroraSans, system-ui, sans-serif; }
 .butler-calendar-mini .dui-nav { width: 32px; min-width: 32px; height: 36px; border: 0; }
 .butler-calendar-mini-grid { display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); }
-.butler-calendar-mini-grid > span { font: 11px/25px LarkeBold, system-ui, sans-serif; text-align: center; color: var(--calendar-muted); }
+.butler-calendar-mini-grid > span { font: 11px/25px AuroraDisplay, AuroraSans, system-ui, sans-serif; text-align: center; color: var(--calendar-muted); }
 .butler-calendar-mini-grid button { position: relative; min-width: 0; height: 28px; padding: 0; border: 0;
   background: transparent; color: var(--calendar-ink); cursor: pointer; font-size: 13px; }
 .butler-calendar-mini-grid button[data-outside="true"] { color: var(--calendar-muted); }
@@ -76,7 +76,7 @@
   left: 5px;
   right: 5px;
   gap: 2px;
-  font: 11px/14px LarkeBold, system-ui, sans-serif;
+  font: 11px/14px AuroraDisplay, AuroraSans, system-ui, sans-serif;
   color: var(--dui-color-navy);
   pointer-events: none;
 }
@@ -116,7 +116,7 @@ button.butler-calendar-entry:hover { background: #d0e2ed; }
   margin-bottom: 14px;
 }
 .butler-calendar-planner-head h2, .butler-calendar-upcoming h2 {
-  font: 20px/1.22 LarkeBold, system-ui, sans-serif;
+  font: 20px/1.22 AuroraDisplay, AuroraSans, system-ui, sans-serif;
   color: var(--calendar-ink);
   margin: 0;
 }
@@ -146,7 +146,7 @@ button.butler-calendar-entry:hover { background: #d0e2ed; }
 .butler-calendar-timeline thead th:first-child { width: 49px; }
 .butler-calendar-timeline tbody th {
   padding-right: 6px;
-  font: 12px LarkeBold, system-ui, sans-serif;
+  font: 12px AuroraDisplay, AuroraSans, system-ui, sans-serif;
   text-align: right;
   color: var(--calendar-muted);
 }
@@ -163,7 +163,7 @@ button.butler-calendar-entry:hover { background: #d0e2ed; }
 .butler-calendar-date span { font-size: 12px; color: var(--calendar-muted); }
 .butler-calendar-date strong { font-size: 17px; font-weight: normal; }
 .butler-calendar-date[aria-current="date"] { color: var(--dui-color-source-blue); background: var(--calendar-soft); }
-.butler-calendar-day-heading { font: 14px LarkeBold, system-ui, sans-serif; color: var(--calendar-muted); }
+.butler-calendar-day-heading { font: 14px AuroraDisplay, AuroraSans, system-ui, sans-serif; color: var(--calendar-muted); }
 .butler-calendar-add-slot {
   position: absolute;
   inset: 0;
@@ -210,7 +210,7 @@ button.butler-calendar-entry:hover { background: #d0e2ed; }
   padding: 9px 4px;
   font-size: 14px;
 }
-.butler-calendar-upcoming time { font: 13px LarkeThin, system-ui, sans-serif; color: var(--calendar-muted); }
+.butler-calendar-upcoming time { font: 13px AuroraSans, system-ui, sans-serif; color: var(--calendar-muted); }
 .butler-calendar-upcoming span { overflow-wrap: anywhere; }
 .butler-calendar-upcoming button:hover, .butler-calendar-date:hover, .butler-calendar-today:hover {
   background: var(--calendar-soft);
